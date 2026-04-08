@@ -1,0 +1,12 @@
+# Gestion_Projets_Calcul
+Application Python pour collecter les donnée des projet de calculs.
+
+## Prérequis
+la version de python installé sur la machine: Python 3.13.0
+
+## Installation des dépendances
+depuis Gestion_Projets_Calcul lance la cmd : pip install -r requirements.txt
+
+## lanccer le projet 
+depuis Gestion_Projets_Calcul lance la cmd : py .\main.py
+

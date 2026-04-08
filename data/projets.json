@@ -1,0 +1,1128 @@
+[
+  {
+    "nom": "11sssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Catia",
+      "Patran"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": ",,,,,,,,,,,,,,",
+    "commentaire": ",,,,,,,,,,,,,,",
+    "directory": ",,,,,,,,,,,,",
+    "id": "8b903085-2561-4488-88f7-0d3c83d875ae",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "salma",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "bb2fbb92-69f2-4dea-9839-a522e212a017",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "nonononono",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "74b04a09-3b4a-4fca-aa8f-33e9fed5a92c",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "e8d28442-6e4d-4751-8e04-be1407f55370",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "0bb12fee-414b-4c60-945b-64dd6c442b13",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "558ea934-4df8-4e80-aaa2-8856e81e7470",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "7b13ae36-c9dc-45a8-926c-a8936d373088",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie) (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "3520d683-1412-4439-bca6-118b1bde2c19",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "55555555555555555555 (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "0d8e9391-d3fd-4544-9fde-705d18b23d9a",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie) (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "8617bd21-1c91-4267-b9ef-7fe4cbb2d3b9",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie) (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "6025ab34-ad00-443b-b6e7-d4ecdb19b593",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "11sssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Catia",
+      "Patran"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": ",,,,,,,,,,,,,,",
+    "commentaire": ",,,,,,,,,,,,,,",
+    "directory": ",,,,,,,,,,,,",
+    "id": "039b7556-f9e0-49b9-a9c4-14f2643cca9c",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "11sssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Catia",
+      "Patran"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": ",,,,,,,,,,,,,,",
+    "commentaire": ",,,,,,,,,,,,,,",
+    "directory": ",,,,,,,,,,,,",
+    "id": "e42cd8e4-21f0-4605-b99e-f99482c5a31a",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "23aeb042-a37f-4e08-8ef0-a79ceaf32607",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie) (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "b50c3626-b8e1-4966-af48-8c881599c655",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "ssssssssssss (copie) (copie) (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "7c4e3b25-4fb5-47fb-b664-0b34d42fa649",
+    "id_utilisateur": "UP688077111",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "salmaaaaa",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "9e6fc3c0-7a06-4c3f-915d-24e34e49f767",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-23"
+  },
+  {
+    "nom": "salmaaaaa (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "",
+    "directory": "111",
+    "id": "1dcdd5ae-0ced-4692-a556-24c01ca7c01a",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "salmaa",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "commentaire": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "directory": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "id": "966eb380-e730-45f2-9d77-5f722b7b07ea",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "bbbbbbbbbbbbbbbbbb",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp",
+      ".word",
+      ".xls"
+    ],
+    "type_calculs": [
+      "Analyse FEM",
+      "Fixations",
+      "Efforts d'interfaces"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "111111111111111111",
+    "commentaire": "1111111111111",
+    "directory": "111111111111",
+    "id": "bafad42d-d9ae-4abc-a6af-36873d2f94aa",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "vvvvvvvvvvvvvvvvvvvv",
+    "type_etude": [
+      "Mécanique",
+      "Thermique",
+      "Fluide"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "bbbbbbbbbbbbbb",
+    "commentaire": "bbbbbbbbbbb",
+    "directory": "bbbbbbbbbbbbbb",
+    "id": "ad5489dc-8177-4944-8e14-70bd9ba3efb3",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "qqqqqqqqqqq",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "1",
+    "directory": "1",
+    "id": "1867d4ae-5ec1-4ce1-8dae-7388171d06a2",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "3333333333333",
+    "type_etude": null,
+    "type_donnees_entrees": null,
+    "type_calculs": null,
+    "logiciels_utilises": null,
+    "livrable": null,
+    "client": "Airbus-FTI",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "2",
+    "commentaire": "11111111",
+    "directory": "111111111111",
+    "id": "ce9b2e21-5e54-4f89-bc5c-66cfc1326907",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "wwwwwwwwwwwwww",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "1",
+    "directory": "1",
+    "id": "d694f892-36b9-4983-a9fa-190cd2674e39",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-24"
+  },
+  {
+    "nom": "111111111",
+    "type_etude": [
+      "Thermique",
+      "Non linaire",
+      "Mécanique",
+      "Fluide"
+    ],
+    "type_donnees_entrees": [
+      ".xls"
+    ],
+    "type_calculs": [
+      "Analyse FEM",
+      "Fixations",
+      "Poutre",
+      "Analyse déformation"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Patran",
+      "Hypermesh",
+      "Nastran"
+    ],
+    "livrable": [
+      "Pdf",
+      "Fichiers de calculs (.xls)"
+    ],
+    "client": "Safran",
+    "statut": "Archivé",
+    "type_activites": "Complexe",
+    "type_contrat": "Contrat Cadre -UO",
+    "collaborateur_referent": "222222222",
+    "commentaire": "2222222222",
+    "directory": "2222222",
+    "id": "242f1a42-e15b-4c43-9546-220a1f2a98be",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-25"
+  },
+  {
+    "nom": "ssssss",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "1",
+    "directory": "1",
+    "id": "6edfe9eb-9cc7-4301-8a34-0daf65885ed6",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "ssss",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [],
+    "logiciels_utilises": [],
+    "livrable": [],
+    "client": [],
+    "statut": [],
+    "type_activites": [],
+    "type_contrat": [],
+    "collaborateur_referent": "",
+    "commentaire": "",
+    "directory": "",
+    "id": "0efba593-1640-45d9-9fe1-3f55b8cbdc0e",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "33333333",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [],
+    "logiciels_utilises": [],
+    "livrable": [],
+    "client": [],
+    "statut": [],
+    "type_activites": [],
+    "type_contrat": [],
+    "collaborateur_referent": "",
+    "commentaire": "",
+    "directory": "",
+    "id": "b50d8f50-5e1b-4929-be67-67a5bb21236f",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "222",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "1",
+    "commentaire": "1",
+    "directory": "1",
+    "id": "a546be83-ade7-4189-bfea-f44750e9a5ec",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "xxxxxxxxxxxx",
+    "type_etude": [],
+    "type_donnees_entrees": [
+      ".xls"
+    ],
+    "type_calculs": [
+      "Efforts d'interfaces"
+    ],
+    "logiciels_utilises": [
+      "Catia"
+    ],
+    "livrable": [
+      "E mail"
+    ],
+    "client": "Safran",
+    "statut": "Archivé",
+    "type_activites": "Complexe",
+    "type_contrat": "Contrat Cadre -UO",
+    "collaborateur_referent": "33333333333",
+    "commentaire": "11111111111111111",
+    "directory": "xxxxxxxxxxxxxxx",
+    "id": "9e86939d-22f0-4c99-b382-bf54fec87428",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "hhhhhh",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus"
+    ],
+    "livrable": [
+      "PPT"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": "hhhhhhh",
+    "commentaire": "hhhhhh",
+    "directory": "hhhhhhhhh",
+    "id": "eac3632b-5e2b-446e-8ab2-f9e2b59f72ff",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "sasasas",
+    "collaborateur_referent": "",
+    "commentaire": "22222222",
+    "directory": "",
+    "type_etude": [
+      "Mécanique",
+      "Thermique",
+      "Dynamique",
+      "Fluide"
+    ],
+    "type_donnees_entrees": [
+      ".stp",
+      ".word"
+    ],
+    "type_calculs": [
+      "Analyse FEM",
+      "Fixations",
+      "Chape",
+      "Efforts d'interfaces"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Hypermesh",
+      "Catia"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "id": "29c73c94-8edb-493a-b835-9fbf955aa11a",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "salma",
+    "collaborateur_referent": "1111",
+    "commentaire": "1111",
+    "directory": "111",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [
+      "Fixations"
+    ],
+    "logiciels_utilises": [
+      "Ansys"
+    ],
+    "livrable": [],
+    "client": "Airbus-FTI",
+    "statut": "Terminé",
+    "type_activites": "Simple",
+    "type_contrat": "Assistance technique",
+    "id": "0cb632f3-931f-4b0e-bf1a-4170f44ad0ca",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "salma (copie)",
+    "collaborateur_referent": "1111",
+    "commentaire": "1111",
+    "directory": "111",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [
+      "Fixations"
+    ],
+    "logiciels_utilises": [
+      "Ansys"
+    ],
+    "livrable": [],
+    "client": "Airbus-FTI",
+    "statut": "Terminé",
+    "type_activites": "Simple",
+    "type_contrat": "Assistance technique",
+    "id": "11e0445a-4e09-40e4-813c-683be67e24b3",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "222",
+    "collaborateur_referent": "222",
+    "commentaire": "2222",
+    "directory": "2222",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".word"
+    ],
+    "type_calculs": [
+      "Fixations"
+    ],
+    "logiciels_utilises": [
+      "Ansys"
+    ],
+    "livrable": [
+      ".bdf"
+    ],
+    "client": "Airbus-FTI",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "id": "a7d65cd8-76da-445f-8741-fc3f23b26bdf",
+    "id_utilisateur": "UP602277811",
+    "date_creation": "2026-02-26"
+  },
+  {
+    "nom": "111",
+    "collaborateur_referent": "11",
+    "commentaire": "111",
+    "directory": "111",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [],
+    "logiciels_utilises": [],
+    "livrable": [],
+    "client": [],
+    "statut": [],
+    "type_activites": [],
+    "type_contrat": [],
+    "id": "9ec2f7f0-83a9-4222-b934-4be215d2a006",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-03-17"
+  },
+  {
+    "nom": "ss",
+    "Mots_cles": "sss",
+    "collaborateur_referent": "sss",
+    "commentaire": "sss",
+    "directory": "",
+    "type_etude": [],
+    "type_donnees_entrees": [],
+    "type_calculs": [],
+    "logiciels_utilises": [],
+    "livrable": [],
+    "client": [],
+    "statut": [],
+    "type_activites": [],
+    "type_contrat": [],
+    "id": "1b6c4893-dbd2-4569-bd35-8c3e97863596",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-03-17"
+  },
+  {
+    "nom": "1",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Catia",
+      "Patran"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": ",,,,,,,,,,,,,,",
+    "commentaire": ",,,,,,,,,,,,,,",
+    "directory": ",,,,,,,,,,,,",
+    "id": "7b764ced-1f45-49cd-9e65-a6dc60236dd6",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-04-08"
+  },
+  {
+    "nom": "1 (copie)",
+    "type_etude": [
+      "Mécanique"
+    ],
+    "type_donnees_entrees": [
+      ".stp"
+    ],
+    "type_calculs": [
+      "Analyse FEM"
+    ],
+    "logiciels_utilises": [
+      "Abaqus",
+      "Ansys",
+      "Catia",
+      "Patran"
+    ],
+    "livrable": [
+      "PPT",
+      ".bdf",
+      "E mail",
+      "Dossier de justif/certif (.docx)"
+    ],
+    "client": "Airbus",
+    "statut": "En cours",
+    "type_activites": "Simple",
+    "type_contrat": "Prestation au forfait",
+    "collaborateur_referent": ",,,,,,,,,,,,,,",
+    "commentaire": ",,,,,,,,,,,,,,",
+    "directory": ",,,,,,,,,,,,",
+    "id": "6b10432b-e2ca-4240-8e55-9c1e05320002",
+    "id_utilisateur": "UP60077111",
+    "date_creation": "2026-04-08"
+  },
+  {
+    "nom": "testedd",
+    "Mots_cles": "kkkkk",
+    "collaborateur_referent": "kkkk",
+    "commentaire": "",
+    "directory": "kkkk",
+    "date_debut": "",
+    "date_fin": "",
+    "type_etude": [
+      "Fluide"
+    ],
+    "type_donnees_entrees": [
+      ".xls"
+    ],
+    "type_calculs": [
+      "Analyse FEM",
+      "Fixations",
+      "Efforts d'interfaces",
+      "Mode propre",
+      "Dépliage",
+      "Délaminage",
+      "Flambage",
+      "Composite"
+    ],
+    "logiciels_utilises": [
+      "Ansys",
+      "Patran",
+      "Hypermesh"
+    ],
+    "livrable": [],
+    "client": "vbbbb",
+    "statut": "En cours",
+    "type_activites": "Intermédiare",
+    "type_contrat": "Prestation au forfait",
+    "id": "95e31ebd-c224-40ed-8f18-29839a7bffc1",
+    "id_utilisateur": "Salma",
+    "date_creation": "2026-04-08"
+  }
+]
